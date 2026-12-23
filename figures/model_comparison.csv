@@ -1,0 +1,4 @@
+,RMSPE,MAPE,train_s,predict_s,RMSPE_vs_baseline_%
+Baseline,0.1468,0.1079,0.0,0.0,0.0
+Random forest,0.1511,0.1103,50.7411,0.4666,-2.9273
+LightGBM,0.1274,0.0923,86.9956,12.3316,13.1852

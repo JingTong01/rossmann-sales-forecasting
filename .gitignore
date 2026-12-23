@@ -1,0 +1,18 @@
+# Data (Kaggle's rules don't allow redistributing it)
+data/
+
+# Saved model
+rossmann_lgbm.txt
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+venv/
+.venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+submission.csv
