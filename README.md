@@ -61,5 +61,3 @@ jupyter notebook notebooks/rossmann_forecast_lgbm_vs_rf.ipynb
 └── README.md
 ```
 
-## Author
-Jing Tong · [GitHub](https://github.com/JingTong01)
